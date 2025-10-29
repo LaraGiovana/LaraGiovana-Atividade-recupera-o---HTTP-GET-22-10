@@ -1,102 +1,102 @@
 [
     {
-        "nome": "Caixa de Bombom",
-        "preco": 12.00,
+        "nome": "Manteiga",
+        "preco": 9.80,
         "tipo": "Comida"
     },
     {
-        "nome": "Refrigerante",
-        "preco": 6.50,
+        "nome": "Suco de Laranja",
+        "preco": 7.20,
         "tipo": "Bebida"
     },
     {
-        "nome": "Sabonete",
-        "preco": 2.00,
+        "nome": "Sabão Líquido",
+        "preco": 19.50,
+        "tipo": "Produto de Limpeza"
+    },
+    {
+        "nome": "Condicionador",
+        "preco": 18.90,
         "tipo": "Higiene"
     },
     {
-        "nome": "Shampoo",
-        "preco": 23.00,
-        "tipo": "Higiene"
-    },
-    {
-        "nome": "Biscoito",
-        "preco": 3.50,
+        "nome": "Cereal",
+        "preco": 14.50,
         "tipo": "Comida"
     },
     {
-        "nome": "Arroz",
-        "preco": 15.00,
+        "nome": "Água",
+        "preco": 3.00,
+        "tipo": "Bebida"
+    },
+    {
+        "nome": "Molho de Tomate",
+        "preco": 5.70,
         "tipo": "Comida"
     },
     {
-        "nome": "Feijão",
+        "nome": "Alvejante",
+        "preco": 10.80,
+        "tipo": "Produto de Limpeza"
+    },
+    {
+        "nome": "Escova de Dentes",
         "preco": 7.50,
-        "tipo": "Comida"
-    },
-    {
-        "nome": "Detergente",
-        "preco": 3.50,
-        "tipo": "Produto de Limpeza"
-    },
-    {
-        "nome": "Sabão em pó",
-        "preco": 18.00,
-        "tipo": "Produto de Limpeza"
-    },
-    {
-        "nome": "Creme dental",
-        "preco": 5.50,
         "tipo": "Higiene"
     },
     {
-        "nome": "Café",
-        "preco": 14.00,
+        "nome": "Lenço Umedecido",
+        "preco": 9.00,
+        "tipo": "Higiene"
+    },
+    {
+        "nome": "Feijão Preto",
+        "preco": 8.20,
         "tipo": "Comida"
     },
     {
-        "nome": "Leite",
-        "preco": 6.00,
+        "nome": "Sabonete Líquido",
+        "preco": 11.30,
+        "tipo": "Higiene"
+    },
+    {
+        "nome": "Suco de Uva",
+        "preco": 8.90,
         "tipo": "Bebida"
     },
     {
-        "nome": "Farinha",
-        "preco": 5.00,
-        "tipo": "Comida"
-    },
-    {
-        "nome": "Açúcar",
-        "preco": 4.50,
-        "tipo": "Comida"
-    },
-    {
-        "nome": "Macarrão",
-        "preco": 6.99,
-        "tipo": "Comida"
-    },
-    {
-        "nome": "Desinfetante",
-        "preco": 9.00,
+        "nome": "Desinfetante Floral",
+        "preco": 12.40,
         "tipo": "Produto de Limpeza"
     },
     {
-        "nome": "Papel Toalha",
-        "preco": 8.00,
+        "nome": "Papel Higiênico",
+        "preco": 15.00,
         "tipo": "Higiene"
     },
     {
-        "nome": "Desodorante",
-        "preco": 12.00,
-        "tipo": "Higiene"
-    },
-    {
-        "nome": "Pão de Forma",
-        "preco": 6.50,
+        "nome": "Arroz Integral",
+        "preco": 16.80,
         "tipo": "Comida"
     },
     {
-        "nome": "Queijo",
-        "preco": 18.00,
+        "nome": "Farinha de Trigo",
+        "preco": 6.30,
+        "tipo": "Comida"
+    },
+    {
+        "nome": "Queijo Minas",
+        "preco": 22.50,
+        "tipo": "Comida"
+    },
+    {
+        "nome": "Sabão em Barra",
+        "preco": 5.60,
+        "tipo": "Produto de Limpeza"
+    },
+    {
+        "nome": "Iogurte Natural",
+        "preco": 7.90,
         "tipo": "Comida"
     }
 ]
