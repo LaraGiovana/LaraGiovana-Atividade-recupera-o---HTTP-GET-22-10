@@ -1,0 +1,102 @@
+[
+    {
+        "nome": "Caixa de Bombom",
+        "preco": 12.00,
+        "tipo": "Comida"
+    },
+    {
+        "nome": "Refrigerante",
+        "preco": 6.50,
+        "tipo": "Bebida"
+    },
+    {
+        "nome": "Sabonete",
+        "preco": 2.00,
+        "tipo": "Higiene"
+    },
+    {
+        "nome": "Shampoo",
+        "preco": 23.00,
+        "tipo": "Higiene"
+    },
+    {
+        "nome": "Biscoito",
+        "preco": 3.50,
+        "tipo": "Comida"
+    },
+    {
+        "nome": "Arroz",
+        "preco": 15.00,
+        "tipo": "Comida"
+    },
+    {
+        "nome": "Feijão",
+        "preco": 7.50,
+        "tipo": "Comida"
+    },
+    {
+        "nome": "Detergente",
+        "preco": 3.50,
+        "tipo": "Produto de Limpeza"
+    },
+    {
+        "nome": "Sabão em pó",
+        "preco": 18.00,
+        "tipo": "Produto de Limpeza"
+    },
+    {
+        "nome": "Creme dental",
+        "preco": 5.50,
+        "tipo": "Higiene"
+    },
+    {
+        "nome": "Café",
+        "preco": 14.00,
+        "tipo": "Comida"
+    },
+    {
+        "nome": "Leite",
+        "preco": 6.00,
+        "tipo": "Bebida"
+    },
+    {
+        "nome": "Farinha",
+        "preco": 5.00,
+        "tipo": "Comida"
+    },
+    {
+        "nome": "Açúcar",
+        "preco": 4.50,
+        "tipo": "Comida"
+    },
+    {
+        "nome": "Macarrão",
+        "preco": 6.99,
+        "tipo": "Comida"
+    },
+    {
+        "nome": "Desinfetante",
+        "preco": 9.00,
+        "tipo": "Produto de Limpeza"
+    },
+    {
+        "nome": "Papel Toalha",
+        "preco": 8.00,
+        "tipo": "Higiene"
+    },
+    {
+        "nome": "Desodorante",
+        "preco": 12.00,
+        "tipo": "Higiene"
+    },
+    {
+        "nome": "Pão de Forma",
+        "preco": 6.50,
+        "tipo": "Comida"
+    },
+    {
+        "nome": "Queijo",
+        "preco": 18.00,
+        "tipo": "Comida"
+    }
+]
